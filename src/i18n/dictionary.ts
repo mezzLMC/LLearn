@@ -13,6 +13,7 @@ const fr = {
   next: 'Suivant',
   previous: 'Précédent',
   restart: 'Début',
+  end: 'Fin',
   step: 'Étape',
   notes: {
     start: 'La locomotive (head) indique le premier wagon.',
@@ -98,6 +99,7 @@ const en: typeof fr = {
   next: 'Next',
   previous: 'Back',
   restart: 'Start',
+  end: 'End',
   step: 'Step',
   notes: {
     start: 'The locomotive (head) points to the first car.',

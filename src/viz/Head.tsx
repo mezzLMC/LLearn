@@ -1,19 +1,25 @@
-import type { View } from './Car';
+import { Wheel } from './Wheel';
 
-export function Head({ view }: { view: View }) {
+export function Head() {
   return (
-    <g>
-      {view === 'train' ? (
-        <>
-          <path d="M 0 70 L 0 34 L 34 34 L 34 14 L 56 14 L 56 34 L 70 34 L 70 0 L 130 0 L 130 70 Z" fill="var(--mantine-color-blue-filled)" />
-          {[30, 100].map((cx) => (
-            <circle key={cx} cx={cx} cy={74} r={12} fill="var(--epitech-muted-strong)" />
-          ))}
-        </>
-      ) : (
-        <rect x={40} y={16} width={90} height={48} rx={2} fill="var(--mantine-color-blue-filled)" />
-      )}
-      <text x={100} y={44} textAnchor="middle" className="subtext mono viz-on-car">head</text>
-    </g>
+    <>
+      <g data-part="train">
+        {[0, 1, 2].map((i) => (
+          <circle key={i} data-smoke cx={32} cy={-8} r={7} fill="var(--epitech-muted)" opacity={0} />
+        ))}
+        <rect x={22} y={0} width={20} height={26} rx={3} fill="var(--mantine-color-blue-8)" />
+        <rect x={18} y={-4} width={28} height={8} rx={3} fill="var(--mantine-color-blue-9)" />
+        <path d="M 4 72 L 14 46 L 14 72 Z" fill="var(--mantine-color-green-bright-filled)" />
+        <rect x={14} y={22} width={76} height={50} rx={18} fill="var(--mantine-color-blue-filled)" />
+        <rect x={70} y={4} width={54} height={68} rx={8} fill="var(--mantine-color-blue-filled)" />
+        <rect x={64} y={-2} width={66} height={10} rx={4} fill="var(--mantine-color-blue-9)" />
+        <rect x={82} y={16} width={30} height={20} rx={4} fill="var(--mantine-color-blue-1)" />
+        <Wheel cx={34} />
+        <Wheel cx={66} />
+        <Wheel cx={104} />
+      </g>
+      <rect data-part="boxes" x={36} y={14} width={94} height={46} rx={12} fill="var(--mantine-color-blue-filled)" />
+      <text x={90} y={52} textAnchor="middle" className="subtext mono viz-on-car">head</text>
+    </>
   );
 }

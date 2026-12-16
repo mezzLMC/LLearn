@@ -1,6 +1,6 @@
 import { Button, Group, Stack } from '@mantine/core';
 import { SectionTitle, type Pillar } from '@epitech/ui';
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 
 import { listFrom, runAll } from '../list/machine';
 import type { Op } from '../list/types';
@@ -29,6 +29,7 @@ export function LearnPage() {
   // use-after-free cannot happen with a garbage collector
   const pitfalls = PITFALLS.filter((p) => codeLang === 'c' || p.name !== 'bug_destroy');
   const active = codeLang === 'ts' && demo.name === 'bug_destroy' ? BASICS[0]! : demo;
+  const stage = useRef<HTMLDivElement>(null);
   const frames = useMemo(() => runAll(listFrom(START), [active]).frames, [active]);
 
   const group = (title: string, pillar: Pillar, demos: typeof BASICS | typeof PITFALLS) => (
@@ -40,7 +41,11 @@ export function LearnPage() {
             key={d.name}
             variant={d.name === active.name ? 'filled' : 'default'}
             aria-pressed={d.name === active.name}
-            onClick={() => setDemo(d)}
+            onClick={() => {
+              setDemo(d);
+              // bring the train and its code into view together
+              stage.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }}
           >
             {t.learn.demos[d.name]}
           </Button>
@@ -57,7 +62,9 @@ export function LearnPage() {
       {group(t.learn.basics, 'tech', BASICS)}
       {group(t.learn.pitfalls, 'together', pitfalls)}
       <p className="subtext">{t.learn.pick}</p>
-      <Player key={active.name} frames={frames} />
+      <div ref={stage} className="viz-stage">
+        <Player key={active.name} frames={frames} />
+      </div>
     </Stack>
   );
 }

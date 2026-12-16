@@ -1,46 +1,36 @@
-import { address, CAR, type Placed } from './layout';
+import { address, CAR, HEIGHT } from './layout';
+import { Wheel } from './Wheel';
 
 export type View = 'train' | 'boxes';
 
 type Props = {
-  node: Placed;
-  view: View;
+  id: number;
+  value: number;
+  next: number | null;
   note: string;
 };
 
-const COLOR = {
-  main: 'var(--mantine-color-blue-filled)',
-  held: 'var(--mantine-color-blue-8)',
-  lost: 'var(--mantine-color-orange-filled)',
-  freed: 'var(--mantine-color-pink-filled)',
-};
-
-export function Car({ node, view, note }: Props) {
-  const fill = COLOR[node.status];
-
+export function Car({ id, value, next, note }: Props) {
   return (
-    <g>
-      <rect
-        width={CAR}
-        height={70}
-        rx={view === 'train' ? 10 : 2}
-        fill={fill}
-        fillOpacity={node.status === 'freed' ? 0.35 : 1}
-      />
-      <rect x={6} y={6} width={50} height={58} rx={4} fill="var(--epitech-surface)" />
-      <text x={31} y={43} textAnchor="middle" className="lead" fill="var(--mantine-color-text)">
-        {node.value}
+    <>
+      <g data-part="train">
+        <rect x={10} y={-6} width={CAR - 20} height={10} rx={4} fill="var(--mantine-color-dark-3)" />
+        <Wheel cx={30} />
+        <Wheel cx={CAR - 30} />
+      </g>
+      <rect data-body width={CAR} height={HEIGHT} rx={16} fill="var(--mantine-color-blue-filled)" />
+      <rect data-part="lost" width={CAR} height={HEIGHT} rx={16} fill="var(--mantine-color-orange-filled)" />
+      <rect data-part="freed" width={CAR} height={HEIGHT} rx={16} fill="var(--mantine-color-pink-9)" />
+      <rect x={8} y={8} width={52} height={HEIGHT - 16} rx={10} fill="var(--epitech-surface)" />
+      <text x={34} y={43} textAnchor="middle" className="lead viz-value">{value}</text>
+      <text x={90} y={29} textAnchor="middle" className="subtext mono viz-on-car">next</text>
+      <text x={90} y={51} textAnchor="middle" className="subtext mono viz-on-car">
+        {next === null ? 'NULL' : address(next)}
       </text>
-      <text x={93} y={30} textAnchor="middle" className="subtext mono viz-on-car">next</text>
-      <text x={93} y={50} textAnchor="middle" className="subtext mono viz-on-car">
-        {node.next === null ? 'NULL' : address(node.next)}
+      <circle cx={CAR - 8} cy={HEIGHT / 2} r={4} fill="#ffffff" />
+      <text x={CAR / 2} y={112} textAnchor="middle" className="subtext mono viz-address">
+        {address(id)} {note}
       </text>
-      {view === 'train' && [28, CAR - 28].map((cx) => (
-        <circle key={cx} cx={cx} cy={76} r={10} fill="var(--epitech-muted-strong)" />
-      ))}
-      <text x={CAR / 2} y={102} textAnchor="middle" className="subtext mono">
-        {address(node.id)} {note}
-      </text>
-    </g>
+    </>
   );
 }

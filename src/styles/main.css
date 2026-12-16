@@ -74,26 +74,82 @@ a:hover {
 }
 
 /* Visualisation */
-.viz-on-car {
+svg text.viz-on-car {
   fill: #ffffff;
-  color: #ffffff;
 }
 
-svg text.subtext:not(.viz-on-car) {
-  fill: var(--epitech-muted-strong);
+svg text.viz-value {
+  fill: var(--mantine-color-text);
+  font-weight: 700;
 }
 
-svg text.viz-pointer.subtext {
-  fill: var(--mantine-color-green-bright-light-color);
+svg text.viz-address {
+  fill: var(--epitech-muted);
+}
+
+svg text.viz-pointer {
+  fill: #181818;
+  font-weight: 700;
+}
+
+.viz-stage {
+  min-height: 100vh;
+  scroll-margin-top: 72px;
+}
+
+.viz-code {
+  --tone: var(--mantine-color-blue-filled);
+  position: relative;
+}
+
+.viz-code[data-tone='danger'] {
+  --tone: var(--mantine-color-orange-8);
+}
+
+.viz-cursor {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 0;
+  background: var(--tone);
+  box-shadow: inset 6px 0 0 var(--mantine-color-green-bright-filled);
+}
+
+.viz-flash {
+  height: 100%;
+  background: #ffffff;
+  opacity: 0;
 }
 
 .viz-line {
+  position: relative;
   margin: 0;
-  padding-inline: var(--mantine-spacing-xs);
+  padding: 1px var(--mantine-spacing-md);
   white-space: pre;
 }
 
-.viz-line-active {
-  background: var(--mantine-color-blue-filled);
+.viz-line[data-active] {
   color: #ffffff;
+  font-weight: 700;
+}
+
+.viz-arrow {
+  display: inline-block;
+  width: 2ch;
+  color: var(--mantine-color-green-bright-filled);
+}
+
+.viz-number {
+  display: inline-block;
+  width: 4ch;
+  opacity: 0.6;
+}
+
+.viz-explain {
+  position: relative;
+  margin: 4px var(--mantine-spacing-md) 6px 7ch;
+  padding: 6px var(--mantine-spacing-sm);
+  border-radius: var(--mantine-radius-md);
+  background: var(--mantine-color-green-bright-filled);
+  color: #181818;
+  font-weight: 700;
 }
