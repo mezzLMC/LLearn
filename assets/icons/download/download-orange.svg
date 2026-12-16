@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 93.18 102.49">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-width: 5.66px;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #003bff;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        stroke-width: 5.66px;
+      }
+
+      .cls-3 {
+        fill: #ff5f3a;
+      }
+    </style>
+  </defs>
+  <g id="Flèche_Droite" data-name="Flèche Droite">
+    <g id="Flèche_Haut_Droite" data-name="Flèche Haut Droite">
+      <line class="cls-1" x1="78.43" y1="39.81" x2="48.78" y2="69.46"/>
+      <line class="cls-1" x1="15.65" y1="40.15" x2="44.87" y2="69.37"/>
+      <line class="cls-1" x1="46.92" y1="8.73" x2="46.92" y2="67.46"/>
+    </g>
+    <rect class="cls-3" x="44.04" y="68.54" width="5.53" height="5.71" transform="translate(130.39 88.79) rotate(135)"/>
+  </g>
+  <polyline class="cls-2" points="15.58 75.58 15.58 87.57 78.61 87.57 78.61 75.58"/>
+</svg>

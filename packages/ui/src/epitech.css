@@ -1,0 +1,313 @@
+/*
+ * Epitech semantic tokens (extracted from my.epitech.eu) and Mantine variable overrides.
+ * Selectors use `:root:root` so they win over the variables injected at runtime by MantineProvider.
+ */
+
+:root:root {
+  --mantine-radius-default: 2px;
+  --mantine-heading-font-weight: 700;
+  --epitech-font-display: 'Anton', 'Impact', sans-serif;
+  --epitech-font-label: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --epitech-navbar-width: 250px;
+  --epitech-header-height: 60px;
+  --epitech-pixel-opacity: 0.5;
+}
+
+:root:root[data-mantine-color-scheme='dark'] {
+  --epitech-page: #181818;
+  --epitech-surface: #1f1f1f;
+  --epitech-surface-strong: #141414;
+  --epitech-border: rgba(255, 255, 255, 0.1);
+  --epitech-muted: rgba(255, 255, 255, 0.55);
+  --epitech-muted-strong: rgba(255, 255, 255, 0.88);
+  --epitech-ink: #141414;
+  --epitech-accent-tint: 14%;
+  --epitech-accent-tint-hover: 20%;
+  /* Accent label mechanism: clamp oklch lightness to .44 and scale chroma accordingly. */
+  --epitech-accent-label-l: min(l, 0.44);
+  --epitech-accent-label-c: calc(c * min(l, 0.44) / max(l, 0.001));
+
+  --mantine-color-body: var(--epitech-page);
+  --mantine-color-text: #c9c9c9;
+  --mantine-color-dimmed: var(--epitech-muted);
+  --mantine-color-default: var(--epitech-surface);
+  --mantine-color-default-hover: #262626;
+  --mantine-color-default-color: var(--epitech-muted-strong);
+  --mantine-color-default-border: var(--epitech-border);
+  --mantine-color-placeholder: var(--epitech-muted);
+  --mantine-color-blue-light: color-mix(
+    in srgb,
+    var(--mantine-color-blue-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-blue-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-blue-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-blue-light-color: var(--mantine-color-blue-4);
+  --mantine-color-green-bright-light: color-mix(
+    in srgb,
+    var(--mantine-color-green-bright-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-green-bright-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-green-bright-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-green-bright-light-color: var(--mantine-color-green-bright-filled);
+  --mantine-color-orange-light: color-mix(
+    in srgb,
+    var(--mantine-color-orange-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-orange-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-orange-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-orange-light-color: var(--mantine-color-orange-filled);
+  --mantine-color-pink-light: color-mix(
+    in srgb,
+    var(--mantine-color-pink-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-pink-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-pink-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-pink-light-color: var(--mantine-color-pink-filled);
+  --mantine-color-green-light: color-mix(
+    in srgb,
+    var(--mantine-color-green-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-green-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-green-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-green-light-color: var(--mantine-color-green-filled);
+  --mantine-color-blue-secondary-light: color-mix(
+    in srgb,
+    var(--mantine-color-blue-secondary-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-blue-secondary-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-blue-secondary-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-blue-secondary-light-color: var(--mantine-color-blue-secondary-filled);
+  --mantine-color-orange-secondary-light: color-mix(
+    in srgb,
+    var(--mantine-color-orange-secondary-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-orange-secondary-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-orange-secondary-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-orange-secondary-light-color: var(--mantine-color-orange-secondary-filled);
+  --mantine-color-green-secondary-light: color-mix(
+    in srgb,
+    var(--mantine-color-green-secondary-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-green-secondary-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-green-secondary-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-green-secondary-light-color: var(--mantine-color-green-secondary-filled);
+  --mantine-color-pink-secondary-light: color-mix(
+    in srgb,
+    var(--mantine-color-pink-secondary-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-pink-secondary-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-pink-secondary-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-pink-secondary-light-color: var(--mantine-color-pink-secondary-filled);
+  --mantine-color-red-light: color-mix(
+    in srgb,
+    var(--mantine-color-red-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-red-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-red-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-red-light-color: var(--mantine-color-red-filled);
+}
+
+:root:root[data-mantine-color-scheme='light'] {
+  --epitech-page: #f4f4f2;
+  --epitech-surface: #ffffff;
+  --epitech-surface-strong: #ffffff;
+  --epitech-border: rgba(24, 24, 24, 0.14);
+  --epitech-muted: rgba(24, 24, 24, 0.65);
+  --epitech-muted-strong: rgba(24, 24, 24, 0.92);
+  --epitech-ink: #181818;
+  --epitech-accent-tint: 12%;
+  --epitech-accent-tint-hover: 18%;
+  --epitech-accent-label-l: min(l, 0.44);
+  --epitech-accent-label-c: calc(c * min(l, 0.44) / max(l, 0.001));
+
+  --mantine-color-body: var(--epitech-page);
+  --mantine-color-text: #181818;
+  --mantine-color-dimmed: var(--epitech-muted);
+  --mantine-color-default: var(--epitech-surface);
+  --mantine-color-default-hover: #f0f0ee;
+  --mantine-color-default-color: var(--epitech-muted-strong);
+  --mantine-color-default-border: var(--epitech-border);
+  --mantine-color-placeholder: var(--epitech-muted);
+  --mantine-color-blue-light: color-mix(
+    in srgb,
+    var(--mantine-color-blue-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-blue-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-blue-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-blue-light-color: oklch(
+    from var(--mantine-color-blue-filled) var(--epitech-accent-label-l) var(--epitech-accent-label-c) h
+  );
+  --mantine-color-green-bright-light: color-mix(
+    in srgb,
+    var(--mantine-color-green-bright-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-green-bright-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-green-bright-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-green-bright-light-color: oklch(
+    from var(--mantine-color-green-bright-filled) var(--epitech-accent-label-l) var(--epitech-accent-label-c)
+      h
+  );
+  --mantine-color-orange-light: color-mix(
+    in srgb,
+    var(--mantine-color-orange-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-orange-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-orange-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-orange-light-color: oklch(
+    from var(--mantine-color-orange-filled) var(--epitech-accent-label-l) var(--epitech-accent-label-c) h
+  );
+  --mantine-color-pink-light: color-mix(
+    in srgb,
+    var(--mantine-color-pink-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-pink-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-pink-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-pink-light-color: oklch(
+    from var(--mantine-color-pink-filled) var(--epitech-accent-label-l) var(--epitech-accent-label-c) h
+  );
+  --mantine-color-green-light: color-mix(
+    in srgb,
+    var(--mantine-color-green-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-green-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-green-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-green-light-color: oklch(
+    from var(--mantine-color-green-filled) var(--epitech-accent-label-l) var(--epitech-accent-label-c) h
+  );
+  --mantine-color-blue-secondary-light: color-mix(
+    in srgb,
+    var(--mantine-color-blue-secondary-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-blue-secondary-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-blue-secondary-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-blue-secondary-light-color: oklch(
+    from var(--mantine-color-blue-secondary-filled) var(--epitech-accent-label-l)
+      var(--epitech-accent-label-c) h
+  );
+  --mantine-color-orange-secondary-light: color-mix(
+    in srgb,
+    var(--mantine-color-orange-secondary-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-orange-secondary-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-orange-secondary-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-orange-secondary-light-color: oklch(
+    from var(--mantine-color-orange-secondary-filled) var(--epitech-accent-label-l)
+      var(--epitech-accent-label-c) h
+  );
+  --mantine-color-green-secondary-light: color-mix(
+    in srgb,
+    var(--mantine-color-green-secondary-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-green-secondary-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-green-secondary-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-green-secondary-light-color: oklch(
+    from var(--mantine-color-green-secondary-filled) var(--epitech-accent-label-l)
+      var(--epitech-accent-label-c) h
+  );
+  --mantine-color-pink-secondary-light: color-mix(
+    in srgb,
+    var(--mantine-color-pink-secondary-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-pink-secondary-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-pink-secondary-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-pink-secondary-light-color: oklch(
+    from var(--mantine-color-pink-secondary-filled) var(--epitech-accent-label-l)
+      var(--epitech-accent-label-c) h
+  );
+  --mantine-color-red-light: color-mix(
+    in srgb,
+    var(--mantine-color-red-filled) var(--epitech-accent-tint),
+    transparent
+  );
+  --mantine-color-red-light-hover: color-mix(
+    in srgb,
+    var(--mantine-color-red-filled) var(--epitech-accent-tint-hover),
+    transparent
+  );
+  --mantine-color-red-light-color: oklch(
+    from var(--mantine-color-red-filled) var(--epitech-accent-label-l) var(--epitech-accent-label-c) h
+  );
+}
+
+/* Surfaces: Paper/Card sit on --epitech-surface with a thin --epitech-border. */
+:root:root .mantine-Paper-root,
+:root:root .mantine-Card-root {
+  background-color: var(--epitech-surface);
+  --paper-border-color: var(--epitech-border);
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.24 88.86">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #7298ff;
+      }
+
+      .cls-2 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+        stroke: #003bff;
+        stroke-width: 5.94px;
+      }
+
+      .cls-3 {
+        stroke-linejoin: bevel;
+      }
+    </style>
+  </defs>
+  <rect class="cls-2" x="13.59" y="20.37" width="69.63" height="50.67"/>
+  <polyline class="cls-3" points="13.59 28.87 48.4 55.62 83.22 28.87"/>
+  <line class="cls-2" x1="35.67" y1="45.84" x2="13.59" y2="60.62"/>
+  <line class="cls-2" x1="62.27" y1="45.84" x2="84.36" y2="60.62"/>
+  <rect class="cls-1" x="80.11" y="17.4" width="6.09" height="5.94"/>
+</svg>

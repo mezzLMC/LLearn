@@ -1,0 +1,9 @@
+.root {
+  position: relative;
+  pointer-events: none;
+}
+
+.block {
+  position: absolute;
+  opacity: var(--epitech-pixel-opacity);
+}

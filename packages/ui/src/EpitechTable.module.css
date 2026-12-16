@@ -1,0 +1,18 @@
+.table {
+  --table-border-color: var(--epitech-border);
+  --table-hover-color: color-mix(in srgb, var(--mantine-color-blue-filled) 6%, transparent);
+  --table-striped-color: color-mix(in srgb, var(--epitech-muted) 6%, transparent);
+  background: var(--epitech-surface);
+  font-size: var(--mantine-font-size-sm);
+}
+
+.table thead th {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--epitech-muted-strong);
+  white-space: nowrap;
+}
+
+.table tbody td {
+  color: var(--mantine-color-text);
+}

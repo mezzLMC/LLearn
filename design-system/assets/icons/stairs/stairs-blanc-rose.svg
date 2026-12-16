@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 61.81 61.97">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #ff1ef7;
+      }
+    </style>
+  </defs>
+  <g id="Escalier">
+    <polygon class="cls-1" points="5.23 61.97 0 61.97 0 45.17 14.13 45.17 14.13 31.07 28.25 31.07 28.25 16.96 45.02 16.96 45.02 22.19 33.48 22.19 33.48 36.29 19.35 36.29 19.35 50.4 5.23 50.4 5.23 61.97"/>
+    <polygon class="cls-1" points="50.21 16.96 44.98 16.96 44.98 0 61.81 0 61.81 5.23 50.21 5.23 50.21 16.96"/>
+    <rect class="cls-2" x="44.97" y="16.96" width="5.25" height="5.23"/>
+  </g>
+</svg>

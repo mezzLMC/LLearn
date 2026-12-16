@@ -1,0 +1,99 @@
+/**
+ * Epitech Design System - Main Stylesheet
+ * ========================================
+ */
+
+/* Base styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  /* every animation is GSAP, so Mantine's built-in CSS transitions are off */
+  transition: none !important;
+}
+
+body {
+  margin: 0;
+  background: var(--epitech-page);
+  color: var(--mantine-color-text);
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+}
+
+/* Type styles: every piece of text uses one of these five */
+.title {
+  font-size: var(--mantine-h1-font-size);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.subtitle {
+  font-family: var(--epitech-font-display);
+  font-size: var(--mantine-font-size-xl);
+  font-weight: 400;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.lead {
+  font-size: var(--mantine-font-size-lg);
+  line-height: 1.55;
+  color: var(--epitech-muted-strong);
+}
+
+.p {
+  font-size: var(--mantine-font-size-md);
+  line-height: 1.55;
+}
+
+.subtext {
+  font-size: var(--mantine-font-size-xs);
+  line-height: 1.4;
+  color: var(--epitech-muted);
+}
+
+.mono {
+  font-family: var(--epitech-font-label);
+}
+
+/* Epitech underscore */
+.epi-underscore {
+  color: var(--mantine-color-blue-light-color);
+}
+
+/* Links */
+a {
+  color: var(--mantine-color-blue-light-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Visualisation */
+.viz-on-car {
+  fill: #ffffff;
+  color: #ffffff;
+}
+
+svg text.subtext:not(.viz-on-car) {
+  fill: var(--epitech-muted-strong);
+}
+
+svg text.viz-pointer.subtext {
+  fill: var(--mantine-color-green-bright-light-color);
+}
+
+.viz-line {
+  margin: 0;
+  padding-inline: var(--mantine-spacing-xs);
+  white-space: pre;
+}
+
+.viz-line-active {
+  background: var(--mantine-color-blue-filled);
+  color: #ffffff;
+}

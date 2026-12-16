@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62.29 61.85">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #ff1ef7;
+      }
+    </style>
+  </defs>
+  <g id="Carré">
+    <g id="Carré-2" data-name="Carré">
+      <polygon class="cls-1" points="5.23 28.37 0 28.37 0 0 28.6 0 28.6 5.23 5.23 5.23 5.23 28.37"/>
+      <polygon class="cls-1" points="62.29 28.39 57.06 28.39 57.06 5.25 33.7 5.25 33.7 .03 62.29 .03 62.29 28.39"/>
+      <polygon class="cls-1" points="28.59 61.85 0 61.85 0 33.48 5.23 33.48 5.23 56.63 28.59 56.63 28.59 61.85"/>
+      <polygon class="cls-1" points="62.28 61.85 33.69 61.85 33.69 56.63 57.06 56.63 57.06 33.48 62.28 33.48 62.28 61.85"/>
+    </g>
+    <rect class="cls-2" x="28.62" y="0" width="5.23" height="5.23"/>
+    <rect class="cls-2" x="0" y="28.37" width="5.23" height="5.23"/>
+    <rect class="cls-2" x="57.06" y="28.37" width="5.23" height="5.23"/>
+    <rect class="cls-2" x="28.52" y="56.61" width="5.23" height="5.23"/>
+  </g>
+</svg>

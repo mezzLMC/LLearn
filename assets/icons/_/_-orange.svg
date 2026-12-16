@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48.3 61.88">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #003bff;
+      }
+
+      .cls-2 {
+        fill: #ff5f3a;
+      }
+    </style>
+  </defs>
+  <g id="Message">
+    <g id="Citation">
+      <path class="cls-1" d="M20.02,61.88h-6.55v-13.6H5.13v-5.15H.02V0h48.28v48.28h-14.14l-14.14,13.6ZM5.25,43.05h13.44v12.85l13.36-12.85h11.02V5.23H5.25v37.82Z"/>
+    </g>
+    <rect class="cls-2" x="0" y="43.05" width="5.23" height="5.23"/>
+  </g>
+  <path class="cls-1" d="M18.09,20.21h-2.3v-4.6h4.6v4.6h-2.3ZM29.59,15.61h-9.21v-4.6h9.21v4.6ZM22.69,31.72h-2.3v-4.6h4.6v4.6h-2.3ZM24.99,27.12v-4.6h4.6v4.6h-4.6ZM29.59,22.52v-6.91h4.6v6.91h-4.6Z"/>
+  <polygon class="cls-2" points="22.69 38.63 20.39 38.63 20.39 36.33 20.39 34.02 22.69 34.02 24.99 34.02 24.99 36.33 24.99 38.63 22.69 38.63"/>
+</svg>

@@ -1,0 +1,66 @@
+.root {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--mantine-spacing-sm);
+  padding: var(--mantine-spacing-md);
+  color: inherit;
+  text-decoration: none;
+  background: var(--epitech-surface);
+  border: 1px solid var(--epitech-border);
+  border-radius: var(--mantine-radius-default);
+  transition:
+    border-color 120ms ease,
+    background-color 120ms ease;
+}
+
+.root:hover {
+  border-color: var(--card-accent);
+  background: color-mix(in srgb, var(--card-accent) 6%, var(--epitech-surface));
+}
+
+.root:focus-visible {
+  outline: 2px solid var(--card-accent);
+  outline-offset: 2px;
+}
+
+.icon {
+  flex: none;
+  display: flex;
+  color: var(--card-accent-text);
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-weight: 600;
+  font-size: var(--mantine-font-size-md);
+  color: var(--epitech-muted-strong);
+}
+
+.description {
+  margin-top: 4px;
+  font-size: var(--mantine-font-size-sm);
+  color: var(--epitech-muted);
+}
+
+.meta {
+  margin-top: 8px;
+}
+
+.arrow {
+  flex: none;
+  font-size: 18px;
+  line-height: 1.2;
+  color: var(--epitech-muted);
+  transition:
+    transform 120ms ease,
+    color 120ms ease;
+}
+
+.root:hover .arrow {
+  color: var(--card-accent-text);
+  transform: translateX(3px);
+}

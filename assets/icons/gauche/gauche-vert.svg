@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34.45 61.35">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #003bff;
+      }
+
+      .cls-2 {
+        fill: #00ff8c;
+      }
+    </style>
+  </defs>
+  <g id="Inférieur">
+    <rect class="cls-1" x="-.06" y="12.76" width="38.26" height="5.23" transform="translate(-5.29 17.99) rotate(-45)"/>
+    <rect class="cls-1" x="16.38" y="27.01" width="5.23" height="38.07" transform="translate(-26.99 26.91) rotate(-45)"/>
+    <rect class="cls-2" x="1.08" y="28.14" width="5.23" height="5.23" transform="translate(22.83 6.39) rotate(45)"/>
+  </g>
+</svg>

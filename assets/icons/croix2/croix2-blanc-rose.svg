@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 61.46 61.43">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #ff1ef7;
+      }
+    </style>
+  </defs>
+  <g id="Multiplication">
+    <g id="Multiplier">
+      <rect class="cls-1" x="26.95" y="12.76" width="38.26" height="5.23" transform="translate(2.62 37.09) rotate(-45)"/>
+      <rect class="cls-1" x="-3.71" y="43.48" width="38.16" height="5.23" transform="translate(-28.09 24.37) rotate(-45)"/>
+      <rect class="cls-1" x="43.39" y="27.01" width="5.23" height="38.07" transform="translate(-19.08 46.01) rotate(-45)"/>
+      <rect class="cls-1" x="12.73" y="-3.69" width="5.23" height="38.17" transform="translate(-6.39 15.36) rotate(-45)"/>
+    </g>
+    <rect class="cls-2" x="28.09" y="28.13" width="5.23" height="5.23" transform="translate(30.73 -12.71) rotate(45)"/>
+  </g>
+</svg>

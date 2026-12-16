@@ -1,0 +1,47 @@
+.root {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: var(--mantine-spacing-md);
+}
+
+.bar {
+  flex: none;
+  width: 4px;
+  height: 22px;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--epitech-font-display);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--epitech-muted-strong);
+  white-space: nowrap;
+}
+
+.line {
+  flex: 1;
+  min-width: 24px;
+  height: 1px;
+  background: var(--epitech-border);
+}
+
+.pixels {
+  display: flex;
+  gap: 4px;
+  flex: none;
+}
+
+.pixel {
+  width: 4px;
+  height: 4px;
+  opacity: var(--epitech-pixel-opacity);
+}
+
+.right {
+  flex: none;
+}

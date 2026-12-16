@@ -1,0 +1,98 @@
+/*
+ * Epitech design tokens — reference copy for documentation and non-React pages.
+ *
+ * SOURCE OF TRUTH: packages/ui/src/epitech.css (CSS vars) + packages/ui/src/theme.ts
+ * (palettes, radius, spacing, fonts). React apps never import this file: <EpitechProvider>
+ * already loads Mantine styles, the vendored fonts and epitech.css.
+ *
+ * Scheme attribute set by Mantine: <html data-mantine-color-scheme="dark|light"> (dark = default).
+ * The real file uses `:root:root` selectors to win over the vars injected by MantineProvider.
+ *
+ * Palettes (theme.ts, EPITECH_COLORS; 10 shades via epitechPalette(), shade 6 = filled):
+ *   blue #013afb (primaryColor) · green-bright #00ff97 (TECH) · orange #ff5f3a (TOGETHER)
+ *   pink #ff1ef7 (TOMORROW) · green #00c475 (success) · red = Mantine stock #fa5252 (error)
+ *   blue-secondary #809dfd · orange-secondary #ffb29f · green-secondary #a6ffcc · pink-secondary #ff98fc
+ * Radius xs2/sm4/md8/lg16/xl32, default xs (2px) · spacing xs10/sm12/md16/lg20/xl32
+ * Font sizes xs12/sm14/md16/lg18/xl20 · breakpoints 36/48/62/75/88em · H1 34px/700.
+ */
+
+:root:root {
+  --mantine-radius-default: 2px;
+  --mantine-heading-font-weight: 700;
+  --epitech-font-display: 'Anton', 'Impact', sans-serif;                        /* SectionTitle, KpiStat only */
+  --epitech-font-label: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace; /* MonoLabel, PillarBadge */
+  --epitech-navbar-width: 250px;
+  --epitech-header-height: 60px;
+  --epitech-pixel-opacity: 0.5;
+}
+
+/* ---------------------------- dark (default) ---------------------------- */
+:root:root[data-mantine-color-scheme='dark'] {
+  --epitech-page: #181818;
+  --epitech-surface: #1f1f1f;
+  --epitech-surface-strong: #141414;
+  --epitech-border: rgba(255, 255, 255, 0.1);
+  --epitech-muted: rgba(255, 255, 255, 0.55);
+  --epitech-muted-strong: rgba(255, 255, 255, 0.88);
+  --epitech-ink: #141414;
+  --epitech-accent-tint: 14%;
+  --epitech-accent-tint-hover: 20%;
+  --epitech-accent-label-l: min(l, 0.44);
+  --epitech-accent-label-c: calc(c * min(l, 0.44) / max(l, 0.001));
+
+  --mantine-color-body: var(--epitech-page);
+  --mantine-color-text: #c9c9c9;
+  --mantine-color-dimmed: var(--epitech-muted);
+  --mantine-color-default: var(--epitech-surface);
+  --mantine-color-default-hover: #262626;
+  --mantine-color-default-color: var(--epitech-muted-strong);
+  --mantine-color-default-border: var(--epitech-border);
+  --mantine-color-placeholder: var(--epitech-muted);
+
+  /* "light" variants: tinted background = filled color mixed with transparency. */
+  --mantine-color-blue-light: color-mix(in srgb, var(--mantine-color-blue-filled) var(--epitech-accent-tint), transparent);
+  --mantine-color-blue-light-hover: color-mix(in srgb, var(--mantine-color-blue-filled) var(--epitech-accent-tint-hover), transparent);
+  /* Blue TEXT in dark mode uses blue-4 (#013afb is too dark on #181818); fills stay #013afb. */
+  --mantine-color-blue-light-color: var(--mantine-color-blue-4);
+  /* Other palettes (green-bright, orange, pink, green, *-secondary, red): same light/-hover mix,
+     and -light-color = the filled color itself. Example: */
+  --mantine-color-orange-light: color-mix(in srgb, var(--mantine-color-orange-filled) var(--epitech-accent-tint), transparent);
+  --mantine-color-orange-light-hover: color-mix(in srgb, var(--mantine-color-orange-filled) var(--epitech-accent-tint-hover), transparent);
+  --mantine-color-orange-light-color: var(--mantine-color-orange-filled);
+}
+
+/* -------------------------------- light -------------------------------- */
+:root:root[data-mantine-color-scheme='light'] {
+  --epitech-page: #f4f4f2;
+  --epitech-surface: #ffffff;
+  --epitech-surface-strong: #ffffff;
+  --epitech-border: rgba(24, 24, 24, 0.14);
+  --epitech-muted: rgba(24, 24, 24, 0.65);
+  --epitech-muted-strong: rgba(24, 24, 24, 0.92);
+  --epitech-ink: #181818;
+  --epitech-accent-tint: 12%;
+  --epitech-accent-tint-hover: 18%;
+  --epitech-accent-label-l: min(l, 0.44);
+  --epitech-accent-label-c: calc(c * min(l, 0.44) / max(l, 0.001));
+
+  --mantine-color-body: var(--epitech-page);
+  --mantine-color-text: #181818;
+  --mantine-color-dimmed: var(--epitech-muted);
+  --mantine-color-default: var(--epitech-surface);
+  --mantine-color-default-hover: #f0f0ee;
+  --mantine-color-default-color: var(--epitech-muted-strong);
+  --mantine-color-default-border: var(--epitech-border);
+  --mantine-color-placeholder: var(--epitech-muted);
+
+  /* Every palette: same light/-hover mix; -light-color darkened in oklch for readability. Example: */
+  --mantine-color-green-bright-light: color-mix(in srgb, var(--mantine-color-green-bright-filled) var(--epitech-accent-tint), transparent);
+  --mantine-color-green-bright-light-hover: color-mix(in srgb, var(--mantine-color-green-bright-filled) var(--epitech-accent-tint-hover), transparent);
+  --mantine-color-green-bright-light-color: oklch(from var(--mantine-color-green-bright-filled) var(--epitech-accent-label-l) var(--epitech-accent-label-c) h);
+}
+
+/* Surfaces: Paper/Card sit on --epitech-surface with a thin --epitech-border. */
+:root:root .mantine-Paper-root,
+:root:root .mantine-Card-root {
+  background-color: var(--epitech-surface);
+  --paper-border-color: var(--epitech-border);
+}

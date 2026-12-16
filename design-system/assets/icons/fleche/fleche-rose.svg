@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62.09 62.03">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #003bff;
+      }
+
+      .cls-2 {
+        fill: #ff1ef7;
+      }
+    </style>
+  </defs>
+  <g id="Flèche_Haut_Droite" data-name="Flèche Haut Droite">
+    <g id="Flèche_Haut_Droite-2" data-name="Flèche Haut Droite">
+      <rect class="cls-1" x=".24" width="56.74" height="5.23"/>
+      <rect class="cls-1" x="56.86" y="5.23" width="5.23" height="56.61"/>
+      <rect class="cls-1" x="-9.55" y="30.04" width="77.84" height="5.23" transform="translate(-14.49 30.33) rotate(-45)"/>
+    </g>
+    <rect class="cls-2" x="56.98" y="0" width="5.11" height="5.28"/>
+  </g>
+</svg>
